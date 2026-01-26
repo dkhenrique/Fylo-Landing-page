@@ -1,0 +1,16 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 1rem;
+
+    & .logo img {
+      width: 6rem;
+    }
+
+    & nav ul {
+      display: flex;
+      gap: 1.5rem;
+    }
+}

@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Raleway:wght@400;700&display=swap');
+
+:root {
+  /* Primary Colors */
+  --color-intro-bg: hsl(217, 28%, 15%);
+  --color-main-bg: hsl(218, 28%, 13%);
+  --color-footer-bg: hsl(216, 53%, 9%);
+  --color-testimonials-bg: hsl(219, 30%, 18%);
+
+  /* Accent Colors */
+  --color-accent-teal: hsl(176, 68%, 64%);
+  --color-accent-cyan: hsl(198, 60%, 50%);
+  --color-error: hsl(0, 100%, 63%);
+
+  /* Neutral Colors */
+  --color-white: hsl(0, 0%, 100%);
+
+  /* Typography */
+  --font-body: 'Open Sans', sans-serif;
+  --font-heading: 'Raleway', sans-serif;
+  --font-size-body: 14px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  background: var(--color-accent-cyan);
+  color: var(--color-intro-bg);
+  padding: 0.5rem 1rem;
+  z-index: 999;
+  transition: top 0.2s ease;
+  font-weight: bold;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Reset basics */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-main-bg);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6,
+nav, 
+button, 
+.cta,
+.nav-link {
+  font-family: var(--font-heading);
+}
+
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px dashed var(--color-accent-cyan);
+  outline-offset: 4px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 15rem;
+  padding: 0.95rem 2rem;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--color-accent-teal),
+    var(--color-accent-cyan)
+  );
+  font-weight: 700;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.cta:hover,
+.cta:focus-visible {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+section {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.attribution a {
+  color: var(--color-accent-cyan);
+}

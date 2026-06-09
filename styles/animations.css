@@ -1,0 +1,32 @@
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+}
+
+.reveal--from-left {
+  transform: translate3d(-48px, 0, 0);
+}
+
+.reveal--from-right {
+  transform: translate3d(48px, 0, 0);
+}
+
+.reveal--scale {
+  transform: scale(0.96);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

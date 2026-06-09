@@ -1,70 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Raleway:wght@400;700&display=swap');
+@import "./globals.css";
+@import "./animations.css";
 @import "./header.css";
-
-:root {
-  /* Primary Colors */
-  --color-intro-bg: hsl(217, 28%, 15%);
-  --color-main-bg: hsl(218, 28%, 13%);
-  --color-footer-bg: hsl(216, 53%, 9%);
-  --color-testimonials-bg: hsl(219, 30%, 18%);
-
-  /* Accent Colors */
-  --color-accent-teal: hsl(176, 68%, 64%);
-  --color-accent-cyan: hsl(198, 60%, 50%);
-  --color-error: hsl(0, 100%, 63%);
-
-  /* Neutral Colors */
-  --color-white: hsl(0, 0%, 100%);
-
-  /* Typography */
-  --font-body: 'Open Sans', sans-serif;
-  --font-heading: 'Raleway', sans-serif;
-  --font-size-body: 14px;
-}
-
-/* Reset basics */
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  background-color: var(--color-main-bg);
-  color: var(--color-white);
-  font-family: var(--font-body);
-  font-size: var(--font-size-body);
-  line-height: 1.5;
-  min-height: 100vh;
-}
-
-h1, h2, h3, h4, h5, h6,
-nav, 
-button, 
-.cta {
-  font-family: var(--font-heading);
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-ul {
-  list-style: none;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-.attribution {
-  font-size: 11px;
-  text-align: center;
-  padding: 2rem 0;
-}
-
-.attribution a {
-  color: var(--color-accent-cyan);
-}
+@import "./hero.css";
+@import "./features.css";
+@import "./productive.css";
+@import "./testimonials.css";
+@import "./signup.css";
+@import "./footer.css";

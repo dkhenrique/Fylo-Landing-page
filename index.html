@@ -3,36 +3,277 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
-
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
       href="./images/favicon-32x32.png"
     />
-
     <link rel="stylesheet" href="./styles/index.css" />
-
     <title>
       Frontend Mentor | Fylo landing page with dark theme and features grid
     </title>
   </head>
   <body>
-    <header>
-      <a href="#home" class="logo">
-        <img src="images/logo.svg" alt="logo Fylo" />
-      </a>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
-      <nav>
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#pricing">Team</a></li>
-          <li><a href="#about">Sign In</a></li>
-        </ul>
-      </nav>
+    <header class="main-header">
+      <div class="header-container container">
+        <a href="/" class="logo" aria-label="Fylo Home">
+          <img src="images/logo.svg" alt="" aria-hidden="true" />
+        </a>
+
+        <nav aria-label="Main Navigation">
+          <ul class="nav-list">
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#team" class="nav-link">Team</a></li>
+            <li><a href="#signin" class="nav-link">Sign In</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <main></main>
-    <footer></footer>
+
+    <main id="main">
+      <section class="hero container">
+        <div class="hero__media">
+          <img
+            class="hero__illustration"
+            src="images/illustration-intro.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <picture class="hero__curve" aria-hidden="true">
+            <source media="(min-width: 64em)" srcset="images/bg-curvy-desktop.svg" />
+            <img src="images/bg-curvy-mobile.svg" alt="" />
+          </picture>
+        </div>
+
+        <div class="hero-content">
+          <h1>
+            All your files in one secure location, accessible anywhere.
+          </h1>
+
+          <p>
+            Fylo stores all your most important files in one secure location.
+            Access them wherever you need, share and collaborate with friends,
+            family, and co-workers.
+          </p>
+
+          <a href="#signin" class="cta">Get Started</a>
+        </div>
+      </section>
+
+      <section id="features" class="features container">
+        <h2 class="sr-only">Features</h2>
+
+        <article class="feature-card">
+          <img src="images/icon-access-anywhere.svg" alt="" aria-hidden="true" />
+          <h3>Access your files, anywhere</h3>
+          <p>
+            The ability to use a smartphone, tablet, or computer to access your
+            account means your files follow you everywhere.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/icon-security.svg" alt="" aria-hidden="true" />
+          <h3>Security you can trust</h3>
+          <p>
+            2-factor authentication and user-controlled encryption are just a
+            couple of the security features we allow to help secure your files.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/icon-collaboration.svg" alt="" aria-hidden="true" />
+          <h3>Real-time collaboration</h3>
+          <p>
+            Securely share files and folders with friends, family and
+            colleagues for live collaboration. No email attachments required.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/icon-any-file.svg" alt="" aria-hidden="true" />
+          <h3>Store any type of file</h3>
+          <p>
+            Whether you're sharing holidays photos or work documents, Fylo has
+            you covered allowing for all file types to be securely stored and
+            shared.
+          </p>
+        </article>
+      </section>
+
+      <section id="team" class="productive container">
+        <img
+          class="productive__image"
+          src="images/illustration-stay-productive.png"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <div class="productive__content">
+          <h2>Stay productive, wherever you are</h2>
+          <p>
+            Never let location be an issue when accessing your files. Fylo has
+            you covered for all of your file storage needs.
+          </p>
+          <p>
+            Securely share files and folders with friends, family and colleagues
+            for live collaboration. No email attachments required.
+          </p>
+
+          <a href="#" class="productive__link">
+            <span>See how Fylo works</span>
+            <img src="images/icon-arrow.svg" alt="" aria-hidden="true" />
+          </a>
+        </div>
+      </section>
+
+      <section class="testimonials container">
+        <img
+          class="testimonials__quotes"
+          src="images/bg-quotes.png"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <article class="testimonial-card">
+          <p>
+            Fylo has improved our team productivity by an order of magnitude.
+            Since making the switch our team has become a well-oiled
+            collaboration machine.
+          </p>
+          <div class="testimonial-card__author">
+            <img src="images/profile-1.jpg" alt="" aria-hidden="true" />
+            <div>
+              <h3>Satish Patel</h3>
+              <p>Founder &amp; CEO, Huddle</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <p>
+            Fylo has improved our team productivity by an order of magnitude.
+            Since making the switch our team has become a well-oiled
+            collaboration machine.
+          </p>
+          <div class="testimonial-card__author">
+            <img src="images/profile-2.jpg" alt="" aria-hidden="true" />
+            <div>
+              <h3>Bruce McKenzie</h3>
+              <p>Founder &amp; CEO, Huddle</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <p>
+            Fylo has improved our team productivity by an order of magnitude.
+            Since making the switch our team has become a well-oiled
+            collaboration machine.
+          </p>
+          <div class="testimonial-card__author">
+            <img src="images/profile-3.jpg" alt="" aria-hidden="true" />
+            <div>
+              <h3>Iva Boyd</h3>
+              <p>Founder &amp; CEO, Huddle</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="signin" class="signup container">
+        <div class="signup__card">
+          <h2>Get early access today</h2>
+          <p>
+            It only takes a minute to sign up and our free starter tier is
+            extremely generous. If you have any questions, our support team
+            would be happy to help you.
+          </p>
+
+          <form class="signup__form">
+            <label class="sr-only" for="email">Email address</label>
+            <input
+              id="email"
+              type="email"
+              name="email"
+              autocomplete="email"
+              placeholder="email@example.com"
+            />
+            <button type="submit" class="cta signup__button">
+              Get Started For Free
+            </button>
+          </form>
+
+          <p class="signup__error" aria-live="polite" hidden>
+            Please enter a valid email address
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner container">
+        <a href="/" class="footer__logo" aria-label="Fylo Home">
+          <img src="images/logo.svg" alt="" aria-hidden="true" />
+        </a>
+
+        <div class="footer__grid">
+          <address class="footer__contact">
+            <p>
+              <img src="images/icon-location.svg" alt="" aria-hidden="true" />
+              <span>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua
+              </span>
+            </p>
+            <a href="tel:+15431234567">
+              <img src="images/icon-phone.svg" alt="" aria-hidden="true" />
+              <span>+1-543-123-4567</span>
+            </a>
+            <a href="mailto:example@fylo.com">
+              <img src="images/icon-email.svg" alt="" aria-hidden="true" />
+              <span>example@fylo.com</span>
+            </a>
+          </address>
+
+          <nav aria-label="Footer navigation">
+            <ul class="footer__links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Jobs</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Privacy</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer__socials" aria-label="Social media">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="11" />
+                <text x="12" y="16" text-anchor="middle">f</text>
+              </svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="11" />
+                <text x="12" y="16" text-anchor="middle">t</text>
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="11" />
+                <text x="12" y="16" text-anchor="middle">i</text>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./scripts/main.js"></script>
   </body>
 </html>
